@@ -1,0 +1,12 @@
+# Configuration for Octavia - Standard Video Translator
+target_language: fr   # French (you can change later)
+chunk_duration: 20     # seconds
+max_parallel_jobs: 2
+use_vad: false
+paths:
+  input_dir: samples
+  output_dir: runs
+models:
+  stt: "faster-whisper-large-v2"
+  translation: "Helsinki-NLP/opus-mt-en-fr"
+  tts: "coqui-tts-model"

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+torch
+transformers
+faster-whisper
+pydub
+psutil
+pytest
+pyloudnorm
+requests
+pyyaml
